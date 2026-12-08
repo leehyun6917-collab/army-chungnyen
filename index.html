@@ -2,6 +2,8 @@
 <html lang="ko">
 <head>
   <meta charset="UTF-8">
+  <!-- ChatGPT Ads Pixel -->
+  <script>!function(w,d,s,u){if(w.oaiq)return;var q=function(){q.q.push(arguments)};q.q=[];w.oaiq=q;var j=d.createElement(s);j.async=1;j.src=u;var f=d.getElementsByTagName(s)[0];f.parentNode.insertBefore(j,f);}(window,document,"script","https://bzrcdn.openai.com/sdk/oaiq.min.js");oaiq("init",{pixelId:"MQ15EMVQ1sr2eLT27LJSvG",debug:true});</script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>청년취업진흥교육원 - 구직청원휴가 완벽 지원</title>
   <meta name="description" content="구직청원휴가 비대면 상담 | 당일 증빙서류 발급 | 신청방법 가이드 | 24시간 카카오톡 지원">
@@ -744,6 +746,9 @@ var protect_id = 'j957';
 
     // 처음 클릭한 경우: sessionStorage에 플래그 저장
     sessionStorage.setItem('kakao_consultation_clicked', 'true');
+
+    // ChatGPT 광고 전환 (kakao_chanel) - 세션당 첫 클릭 1회만 전송
+    if (typeof oaiq === 'function') oaiq("measure", "custom", { type: "custom" }, { custom_event_name: "kakao_chanel" });
 
     // 네이버 GFA 전환 (custom001) - 구글·GA4와 같이 세션당 첫 클릭 1회만 전송
     if (typeof naverKakaoConversion === 'function') naverKakaoConversion();
